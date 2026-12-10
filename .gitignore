@@ -1,0 +1,27 @@
+# Секреты и локальные конфиги (в репозиторий не попадают)
+.env/
+.mcp.json
+.claude/memory/
+.claude/settings.local.json
+to_vk_support_photos_wall.txt
+# bootstrap-эндпоинт с живым токеном (временно до запуска; удаляется с сервера на релизе):
+# файл остаётся на диске для деплоя, но в открытый репозиторий не попадает
+build/wp-content/mu-plugins/lumiera-bootstrap.php
+
+# Сессионные артефакты MCP playwright (пересоздаются автоматически)
+.playwright-mcp/
+playwright-mcp-output/
+
+# Зависимости и кэши
+tools/node_modules/
+__pycache__/
+*.pyc
+
+# Локальные бэкапы-артефакты (исходники картин — вне проекта, в G:\Мой диск\Картины)
+build/meta-backup/
+
+# Служебные файлы
+Thumbs.db
+.DS_Store
+nohup.out
+*.log

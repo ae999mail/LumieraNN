@@ -1,0 +1,206 @@
+{
+  "54": {
+    "title": "Белый конь",
+    "series_slug": "animals",
+    "series_name": "Животные"
+  },
+  "108": {
+    "title": "Рассвет",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "100": {
+    "title": "Море и чайки",
+    "series_slug": "sea",
+    "series_name": "Море"
+  },
+  "98": {
+    "title": "Мандала Вселенной",
+    "series_slug": "symbolism",
+    "series_name": "Символизм"
+  },
+  "110": {
+    "title": "Роза",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет"
+  },
+  "114": {
+    "title": "Северное сияние",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "56": {
+    "title": "Березы на святом озере",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "82": {
+    "title": "Кот и бабочка",
+    "series_slug": "animals",
+    "series_name": "Животные"
+  },
+  "124": {
+    "title": "Яхта в море",
+    "series_slug": "sea",
+    "series_name": "Море"
+  },
+  "66": {
+    "title": "Горы",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "64": {
+    "title": "Гортензия",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет"
+  },
+  "74": {
+    "title": "Золотой час 1",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "86": {
+    "title": "Леопард",
+    "series_slug": "animals",
+    "series_name": "Животные"
+  },
+  "96": {
+    "title": "Маки",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет"
+  },
+  "104": {
+    "title": "Ницца море",
+    "series_slug": "sea",
+    "series_name": "Море"
+  },
+  "58": {
+    "title": "Восторг",
+    "series_slug": "symbolism",
+    "series_name": "Символизм"
+  },
+  "78": {
+    "title": "Ирис и бабочка",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет"
+  },
+  "62": {
+    "title": "Гора и ручей",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "88": {
+    "title": "Лодка на закате",
+    "series_slug": "sea",
+    "series_name": "Море"
+  },
+  "92": {
+    "title": "Луна",
+    "series_slug": "symbolism",
+    "series_name": "Символизм"
+  },
+  "116": {
+    "title": "Снегири",
+    "series_slug": "animals",
+    "series_name": "Животные"
+  },
+  "76": {
+    "title": "Золотой час 2",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "84": {
+    "title": "Лаймы",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет"
+  },
+  "106": {
+    "title": "Осенний конь",
+    "series_slug": "animals",
+    "series_name": "Животные"
+  },
+  "102": {
+    "title": "Мост через реку",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "72": {
+    "title": "Звенящие мечты",
+    "series_slug": "symbolism",
+    "series_name": "Символизм"
+  },
+  "52": {
+    "title": "Бабочки",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет"
+  },
+  "94": {
+    "title": "Лунные Камни",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "60": {
+    "title": "Глаз дракона",
+    "series_slug": "animals",
+    "series_name": "Животные"
+  },
+  "122": {
+    "title": "Шоссе в осень",
+    "series_slug": "landscape",
+    "series_name": "Пейзажи"
+  },
+  "50": {
+    "title": "Апельсины",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет",
+    "manual": true
+  },
+  "68": {
+    "title": "Девушка с цветком",
+    "series_slug": "symbolism",
+    "series_name": "Символизм",
+    "manual": true
+  },
+  "70": {
+    "title": "Звенящие мечты 2",
+    "series_slug": "symbolism",
+    "series_name": "Символизм",
+    "manual": true
+  },
+  "80": {
+    "title": "Ирисы на море",
+    "series_slug": "sea",
+    "series_name": "Море",
+    "manual": true
+  },
+  "90": {
+    "title": "Лотос на воде",
+    "series_slug": "flowers",
+    "series_name": "Плоды и цвет",
+    "manual": true
+  },
+  "112": {
+    "title": "Самолет",
+    "series_slug": "symbolism",
+    "series_name": "Символизм",
+    "manual": true
+  },
+  "118": {
+    "title": "Торжество момента",
+    "series_slug": "symbolism",
+    "series_name": "Символизм",
+    "manual": true
+  },
+  "120": {
+    "title": "Черноморский каменный кот",
+    "series_slug": "sea",
+    "series_name": "Море",
+    "manual": true
+  },
+  "130": {
+    "title": "Маленькая радость",
+    "series_slug": "animals",
+    "series_name": "Животные",
+    "manual": true
+  }
+}

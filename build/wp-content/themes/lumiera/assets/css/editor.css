@@ -1,0 +1,48 @@
+/* Editor styles for Lumiera — marina design tokens. */
+
+.editor-styles-wrapper {
+	background: #f7f2e9;
+	color: #211c17;
+	font-family: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	font-size: 16.5px;
+	line-height: 1.65;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4 {
+	font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+	font-weight: 500;
+	line-height: 1.05;
+	letter-spacing: -0.015em;
+}
+
+.editor-styles-wrapper h1 {
+	font-size: clamp(2.75rem, 7vw, 5.75rem);
+}
+
+.editor-styles-wrapper h2 {
+	font-size: clamp(2.125rem, 4.6vw, 3.625rem);
+}
+
+.editor-styles-wrapper a {
+	color: #a64f2b;
+}
+
+.editor-styles-wrapper blockquote {
+	padding-left: 24px;
+	border-left: 1px solid #a64f2b;
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-size: clamp(24px, 3vw, 34px);
+	font-style: italic;
+	line-height: 1.25;
+}
+
+.editor-styles-wrapper .eyebrow {
+	font-size: 11.5px;
+	font-weight: 600;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: #a64f2b;
+}

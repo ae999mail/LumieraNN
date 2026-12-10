@@ -1,0 +1,49 @@
+{
+  "status": "published",
+  "prepared_at": "2026-12-05",
+  "kind": "social_promo",
+  "short_title": "«Маленькая радость»: пост с картиной",
+  "link_target": "https://lumierann.ru/raboty/malenkaya-radost/",
+  "media": {
+    "local_path": "kartiny/Маленькая радость.jpg",
+    "site_url": "https://lumierann.ru/wp-content/uploads/2026/12/malenkaya-radost-v2.jpg",
+    "note": "в соцпостах отправлен локальный оригинал (2118x2838)"
+  },
+  "social": {
+    "telegram": {
+      "text": "«Маленькая радость» 🐈🦋 — так, стоп, не двигаться: бабочка села на кончик носа, вишня цветёт, лето зелёное… (полный текст — в отправленной подписи)",
+      "image_url": null
+    },
+    "vk": {
+      "text": "«Маленькая радость» — так, стоп, не двигаться: бабочка села на кончик носа, вокруг цветёт вишня, и всё лето зелёное. …",
+      "image_url": null
+    }
+  },
+  "publication": {
+    "mode": "published",
+    "telegram": {
+      "status": "published",
+      "previewed": false,
+      "result": {
+        "message_id": 13,
+        "channel": "@LumieraNN",
+        "image": "локальный оригинал, подпись 364/1024"
+      }
+    },
+    "vk": {
+      "status": "published",
+      "previewed": false,
+      "result": {
+        "post_id": 15,
+        "group": "243962961",
+        "attachment": "photo882022766_456239038",
+        "verified": "wall.get: фото в посте, текст содержит «так, стоп, не двигаться»",
+        "note": "пост 13 удалён вручную владельцем (wall.edit/wall.delete недоступны токенам), исправленная версия переопубликована как 15",
+        "url": "https://vk.com/wall-243962961_15"
+      }
+    }
+  },
+  "warnings": [
+    "В VK правки текста существующих постов недоступны токенам; правка = ручное удаление + переопублиация."
+  ]
+}

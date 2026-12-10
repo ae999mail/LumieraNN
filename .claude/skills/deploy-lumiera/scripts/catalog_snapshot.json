@@ -1,0 +1,1043 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-08",
+  "source_site": "https://lumierann.ru",
+  "series": [
+    {
+      "name": "Животные",
+      "slug": "animals"
+    },
+    {
+      "name": "Море",
+      "slug": "sea"
+    },
+    {
+      "name": "Пейзажи",
+      "slug": "landscape"
+    },
+    {
+      "name": "Плоды и цвет",
+      "slug": "flowers"
+    },
+    {
+      "name": "Символизм",
+      "slug": "symbolism"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Акрил, холст",
+      "slug": "akril-holst"
+    },
+    {
+      "name": "Гиперреализм",
+      "slug": "giperrealizm"
+    },
+    {
+      "name": "Графика, бумага",
+      "slug": "grafika-bumaga"
+    },
+    {
+      "name": "Масло, холст",
+      "slug": "maslo-holst"
+    },
+    {
+      "name": "Пастель, бумага",
+      "slug": "pastel-bumaga"
+    }
+  ],
+  "artworks": [
+    {
+      "title": "Море и чайки",
+      "slug": "more-i-chayki",
+      "date": "2026-12-02T15:00:00",
+      "image": "more-i-chayki.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": true
+      }
+    },
+    {
+      "title": "Девушка с цветком",
+      "slug": "devushka-s-tsvetkom",
+      "date": "2026-12-02T16:00:00",
+      "image": "devushka-s-tsvetkom.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 50,
+        "_lumiera_height_cm": 40,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": true
+      }
+    },
+    {
+      "title": "Березы на святом озере",
+      "slug": "berezy-na-svyatom-ozere",
+      "date": "2026-12-02T17:00:00",
+      "image": "berezy-na-svyatom-ozere.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": true
+      }
+    },
+    {
+      "title": "Белый конь",
+      "slug": "belyy-kon",
+      "date": "2026-12-02T18:00:00",
+      "image": "belyy-kon.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 60,
+        "_lumiera_height_cm": 80,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": true
+      }
+    },
+    {
+      "title": "Маленькая радость",
+      "slug": "malenkaya-radost",
+      "date": "2026-12-02T19:00:00",
+      "image": "malenkaya-radost-v2.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 2026,
+        "_lumiera_width_cm": 30,
+        "_lumiera_height_cm": 40,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": true
+      }
+    },
+    {
+      "title": "Апельсины",
+      "slug": "apelsiny",
+      "date": "2026-12-03T09:49:24",
+      "image": "apelsiny.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Бабочки",
+      "slug": "babochki",
+      "date": "2026-12-03T09:50:28",
+      "image": "babochki.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Восторг",
+      "slug": "vostorg",
+      "date": "2026-12-03T09:50:43",
+      "image": "vostorg.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Глаз дракона",
+      "slug": "glaz-drakona",
+      "date": "2026-12-03T09:50:48",
+      "image": "glaz-drakona.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Гора и ручей",
+      "slug": "gora-i-ruchey",
+      "date": "2026-12-03T09:50:53",
+      "image": "gora-i-ruchey.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Гортензия",
+      "slug": "gortenziya",
+      "date": "2026-12-03T09:50:58",
+      "image": "gortenziya.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Горы",
+      "slug": "gory",
+      "date": "2026-12-03T09:51:02",
+      "image": "gory.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Звенящие мечты 2",
+      "slug": "zvenyashchie-mechty-2",
+      "date": "2026-12-03T09:51:12",
+      "image": "zvenyashchie-mechty-2.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Звенящие мечты",
+      "slug": "zvenyashchie-mechty",
+      "date": "2026-12-03T09:51:18",
+      "image": "zvenyashchie-mechty.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Золотой час 1",
+      "slug": "zolotoy-chas-1",
+      "date": "2026-12-03T09:51:21",
+      "image": "zolotoy-chas-1.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Золотой час 2",
+      "slug": "zolotoy-chas-2",
+      "date": "2026-12-03T09:51:25",
+      "image": "zolotoy-chas-2.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Ирис и бабочка",
+      "slug": "iris-i-babochka",
+      "date": "2026-12-03T09:51:30",
+      "image": "iris-i-babochka.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Ирисы на море",
+      "slug": "irisy-na-more",
+      "date": "2026-12-03T09:51:34",
+      "image": "irisy-na-more.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Кот и бабочка",
+      "slug": "kot-i-babochka",
+      "date": "2026-12-03T09:51:39",
+      "image": "kot-i-babochka.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Лаймы",
+      "slug": "laymy",
+      "date": "2026-12-03T09:51:44",
+      "image": "laymy.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Леопард",
+      "slug": "leopard",
+      "date": "2026-12-03T09:51:48",
+      "image": "leopard.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 50,
+        "_lumiera_height_cm": 40,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Лодка на закате",
+      "slug": "lodka-na-zakate",
+      "date": "2026-12-03T09:51:53",
+      "image": "lodka-na-zakate.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Лотос на воде",
+      "slug": "lotos-na-vode",
+      "date": "2026-12-03T09:51:57",
+      "image": "lotos-na-vode.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Луна",
+      "slug": "luna",
+      "date": "2026-12-03T09:52:02",
+      "image": "luna.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Лунные Камни",
+      "slug": "lunnye-kamni",
+      "date": "2026-12-03T09:52:08",
+      "image": "lunnye-kamni.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Маки",
+      "slug": "maki",
+      "date": "2026-12-03T09:52:12",
+      "image": "maki.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Мандала Вселенной",
+      "slug": "mandala-vselennoy",
+      "date": "2026-12-03T09:52:17",
+      "image": "mandala-vselennoy.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Мост через реку",
+      "slug": "most-cherez-reku",
+      "date": "2026-12-03T09:52:27",
+      "image": "most-cherez-reku.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Ницца море",
+      "slug": "nitstsa-more",
+      "date": "2026-12-03T09:52:31",
+      "image": "nitstsa-more.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Осенний конь",
+      "slug": "osenniy-kon",
+      "date": "2026-12-03T09:52:36",
+      "image": "osenniy-kon.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Рассвет",
+      "slug": "rassvet",
+      "date": "2026-12-03T09:52:41",
+      "image": "rassvet.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Роза",
+      "slug": "roza",
+      "date": "2026-12-03T09:52:46",
+      "image": "roza.jpg",
+      "series": [
+        "flowers"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Самолет",
+      "slug": "samolet",
+      "date": "2026-12-03T09:52:49",
+      "image": "samolet.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Северное сияние",
+      "slug": "severnoe-siyanie",
+      "date": "2026-12-03T09:52:55",
+      "image": "severnoe-siyanie.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Снегири",
+      "slug": "snegiri",
+      "date": "2026-12-03T09:52:59",
+      "image": "snegiri.jpg",
+      "series": [
+        "animals"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Торжество момента",
+      "slug": "torzhestvo-momenta",
+      "date": "2026-12-03T09:53:04",
+      "image": "torzhestvo-momenta.jpg",
+      "series": [
+        "symbolism"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Черноморский каменный кот",
+      "slug": "chernomorskiy-kamennyy-kot",
+      "date": "2026-12-03T09:53:08",
+      "image": "chernomorskiy-kamennyy-kot.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Шоссе в осень",
+      "slug": "shosse-v-osen",
+      "date": "2026-12-03T09:53:12",
+      "image": "shosse-v-osen.jpg",
+      "series": [
+        "landscape"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Яхта в море",
+      "slug": "yahta-v-more",
+      "date": "2026-12-03T09:53:17",
+      "image": "yahta-v-more.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 0,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    },
+    {
+      "title": "Оранжевый закат",
+      "slug": "oranzhevyy-zakat",
+      "date": "2026-12-08T06:39:25",
+      "image": "oranzhevyy-zakat.jpg",
+      "series": [
+        "sea"
+      ],
+      "techniques": [],
+      "meta": {
+        "_lumiera_year": 2026,
+        "_lumiera_width_cm": 0,
+        "_lumiera_height_cm": 0,
+        "_lumiera_depth_cm": 0,
+        "_lumiera_size_note": "Круг, диаметр 40 см",
+        "_lumiera_price_rub": 0,
+        "_lumiera_price_on_request": true,
+        "_lumiera_status": "",
+        "_lumiera_inventory_no": "",
+        "_lumiera_framing": "",
+        "_lumiera_caption_override": "",
+        "_lumiera_featured": false
+      }
+    }
+  ],
+  "pages": [
+    {
+      "title": "Политика конфиденциальности",
+      "slug": "politika-konfidencialnosti",
+      "content": "<!-- wp:paragraph -->\n<p>Настоящая политика описывает, как сайт lumierann.ru обрабатывает персональные данные посетителей. Перед публикацией замените текст в квадратных скобках на юридические реквизиты оператора.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">1. Оператор</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Оператор персональных данных: [ФИО], [ИНН/статус самозанятого], [адрес для корреспонденции], e-mail: [контактный e-mail].</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">2. Какие данные собираются</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li>имя и контактные данные, которые вы указываете в формах;</li><!-- /wp:list-item --><!-- wp:list-item --><li>текст сообщения и сведения о заказе;</li><!-- /wp:list-item --><!-- wp:list-item --><li>технические данные: IP-адрес, тип браузера, страницы посещения.</li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">3. Зачем данные нужны</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Чтобы ответить на обращение, обсудить покупку или заказ, отправить работу и вести переписку. Данные не передаются третьим лицам, кроме случаев, предусмотренных законом, и служб доставки при оформлении заказа.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">4. Хранение и защита</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Данные хранятся не дольше, чем нужно для целей обработки, и защищаются организационными и техническими мерами. Доступ к заявкам имеют только уполномоченные лица.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">5. Ваши права</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Вы можете запросить сведения об обработке, исправление или удаление данных, отозвать согласие — напишите на контактный e-mail. Обращения рассматриваются в сроки, установленные законом.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">6. Cookies</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Сайт использует технические cookies, необходимые для работы WordPress и форм. Аналитические и рекламные скрипты на сайте не подключены.</p>\n<!-- /wp:paragraph -->",
+      "featured_image": null
+    },
+    {
+      "title": "Контакты",
+      "slug": "kontakty",
+      "content": "<!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Напишите по вопросам покупки, заказа или сотрудничества. Отвечаю лично.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Если вам понравилась конкретная работа, укажите её название — так проще ответить. Для заказа портрета есть отдельная <a href=\"/zakaz-portreta/\">форма</a>.</p>\n<!-- /wp:paragraph -->",
+      "featured_image": null
+    },
+    {
+      "title": "Заказ портрета",
+      "slug": "zakaz-portreta",
+      "content": "<!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Портрет или картина по вашему замыслу — от первого разговора до готовой работы. Ниже — как проходит заказ.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Как это работает</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list {\"ordered\":true} -->\n<ol class=\"wp-block-list\"><!-- wp:list-item --><li>Знакомство: обсуждаем идею, формат, размер и сроки.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Эскиз и согласование: показываю композицию и палитру.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Работа: пишу картину и держу в курсе на ключевых этапах.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Передача: оформление, упаковка и доставка.</li><!-- /wp:list-item --></ol>\n<!-- /wp:list -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Форматы</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Портрет по фотографии или с натуры, камерная картина для интерьера, подарок. Размер, материал и оформление обсуждаются индивидуально.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Сроки и стоимость</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Срок зависит от размера и сложности. Стоимость рассчитывается после обсуждения замысла.</p>\n<!-- /wp:paragraph -->",
+      "featured_image": null
+    },
+    {
+      "title": "О художнике",
+      "slug": "o-hudozhnike",
+      "content": "<!-- wp:paragraph {\"className\":\"lead\"} -->\n<p class=\"lead\">Марина Еремина — художница. Пишу пейзажи, портреты, животных. Роспись стен. В работах — цвет, фактура и настроение.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Я закончила курсы «Интерьерный художник» школы Людмилы Липовской. Создаю фактурные картины с использованием текстурной пасты, глины.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Сейчас обучаюсь в Академии Арона Оноре по курсам «Гиперреализм» и «Роспись стен». Пишу картины в стиле абстракции и гиперреализма.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Мои полотна рождаются из любви к природе — я стремлюсь уловить мимолётные световые эффекты и передать эмоциональное состояние пейзажа.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Культурный дневник</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Новости о выставках, музеях и событиях города, а также сообщения Lumiera публикуются в разделе <a href=\"/kulturnyj-dnevnik/\">«Культурный дневник»</a>.</p>\n<!-- /wp:paragraph -->",
+      "featured_image": "faktura-04.jpg"
+    },
+    {
+      "title": "Главная",
+      "slug": "glavnaya",
+      "content": "",
+      "featured_image": null
+    }
+  ]
+}

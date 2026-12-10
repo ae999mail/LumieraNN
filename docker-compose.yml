@@ -1,0 +1,69 @@
+# Local Lumiera environment.
+# Copy this file to the project root (next to build/, tools/ and .claude/),
+# then run:  docker compose up -d
+#
+# WordPress:  http://localhost:8080
+# Admin:      http://localhost:8080/wp-admin/
+# Login:      admin / local-admin   (created by the first `wp core install`)
+#
+# The theme and mu-plugins are bind-mounted, so edits in build/ appear
+# immediately. The database and WordPress core live in Docker volumes and can
+# be reset with `docker compose down -v`.
+
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: lumiera
+      MARIADB_USER: lumiera
+      MARIADB_PASSWORD: lumiera
+      MARIADB_ROOT_PASSWORD: lumiera-root
+    volumes:
+      - lumiera_db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  wordpress:
+    image: ${WP_IMAGE:-wordpress:php8.3-apache}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: lumiera
+      WORDPRESS_DB_USER: lumiera
+      WORDPRESS_DB_PASSWORD: lumiera
+      WORDPRESS_DEBUG: 1
+    volumes:
+      - lumiera_wp:/var/www/html
+      - ./build/wp-content/themes/lumiera:/var/www/html/wp-content/themes/lumiera
+      - ./build/wp-content/mu-plugins:/var/www/html/wp-content/mu-plugins
+
+  wpcli:
+    image: ${WP_CLI_IMAGE:-wordpress:cli-php8.3}
+    depends_on:
+      - db
+      - wordpress
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: lumiera
+      WORDPRESS_DB_USER: lumiera
+      WORDPRESS_DB_PASSWORD: lumiera
+    volumes:
+      - lumiera_wp:/var/www/html
+      - ./build/wp-content/themes/lumiera:/var/www/html/wp-content/themes/lumiera
+      - ./build/wp-content/mu-plugins:/var/www/html/wp-content/mu-plugins
+      - ./downloads:/downloads:ro
+    entrypoint: wp
+
+volumes:
+  lumiera_db:
+  lumiera_wp:

@@ -1,0 +1,40 @@
+{
+  "media": {
+    "art-01.jpg": 18,
+    "art-02.jpg": 20,
+    "art-03.jpg": 22,
+    "art-04.jpg": 24,
+    "art-05.jpg": 26,
+    "art-06.jpg": 28,
+    "art-07.jpg": 30,
+    "art-08.jpg": 32,
+    "art-09.jpg": 34,
+    "art-10.jpg": 36,
+    "art-11.jpg": 38,
+    "art-12.jpg": 40,
+    "portrait.jpg": 46
+  },
+  "artworks": {
+    "tishina": 19,
+    "teplyy-svet": 21,
+    "pamyat-o-lete": 23,
+    "severnyy-veter": 25,
+    "utro-v-masterskoy": 27,
+    "krasnaya-nit": 29,
+    "sad-u-doma": 31,
+    "vecherniy-etyud": 33,
+    "bereg": 35,
+    "sentyabr": 37,
+    "portret-v-profil": 39,
+    "natyurmort-s-grushey": 41
+  },
+  "exhibitions": {
+    "tishina-vystavka": 42,
+    "svet-i-pamyat": 43,
+    "molodye-hudozhniki": 44,
+    "osenniy-salon": 45
+  },
+  "pages": {
+    "o-hudozhnike": 5
+  }
+}

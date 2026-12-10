@@ -1,0 +1,96 @@
+{
+  "status": "partially_published",
+  "prepared_at": "2026-12-08",
+  "news_summary": {
+    "content_type": "lumiera_news",
+    "short_title": "Новая картина «Оранжевый закат»",
+    "source_title": "Собственное сообщение Lumiera",
+    "source_url": null,
+    "main_idea": "В галерее появилась новая работа «Оранжевый закат» — круглая картина о закате над морем и равновесии стихий.",
+    "facts": [
+      "Новая работа «Оранжевый закат» добавлена в галерею Lumiera.",
+      "Картина написана акрилом на холсте.",
+      "Формат круглый, диаметр 40 см.",
+      "Год создания — 2026.",
+      "Второе название работы — «Равновесие стихий».",
+      "Работа размещена в серии «Море»."
+    ],
+    "unverified": [],
+    "event": {
+      "title": null,
+      "date": null,
+      "end_date": null,
+      "venue": null,
+      "address": null,
+      "ticket_info": null
+    }
+  },
+  "media": {
+    "status": "ready",
+    "selection": "explicit",
+    "input_file": "d:/tmp/Оранжевый Закат - Равновесие стихий.jpg",
+    "source_image_url": null,
+    "source_page_url": null,
+    "local_path": "posts/assets/2026-12-08_oranzhevyy-zakat/oranzhevyy-zakat.jpg",
+    "public_url": "https://lumierann.ru/wp-content/uploads/2026/12/oranzhevyy-zakat.jpg",
+    "site_attachment_id": 168,
+    "alt": "«Оранжевый закат» — живопись Марины Ереминой",
+    "caption": "«Оранжевый закат», 2026. Акрил, холст, диаметр 40 см.",
+    "credit": "Марина Еремина",
+    "rights_status": "confirmed_by_user"
+  },
+  "site_post": {
+    "section": "Культурный дневник",
+    "title": "«Оранжевый закат» — новая работа",
+    "slug": "oranzhevyy-zakat-novaya-rabota",
+    "url": "https://lumierann.ru/kulturnyj-dnevnik/oranzhevyy-zakat-novaya-rabota/",
+    "excerpt": "Круглая картина о закате над морем: тёплый свет, холодная вода и точка равновесия между стихиями.",
+    "body": "В галерее появилась новая работа — «Оранжевый закат». Это круглая картина диаметром 40 см, написанная акрилом на холсте.\n\nНебо здесь почти не имеет границы: оранжевый, красный и золотой переходят друг в друга, а внизу тяжёлая вода держит отражения. Композиция строится вокруг линии горизонта — места, где огонь и вода находят равновесие. Отсюда и второе название работы — «Равновесие стихий».\n\nАкрил позволяет работать быстро и послойно: где-то краска ложится плотно, мастихином, где-то просвечивает холст. Круглый формат делает работу похожей на окно или на маленькое солнце — она одинаково смотрится на стене и в интерьере.\n\nРабота уже в галерее. Паспорт, размер и условия приобретения — на странице «Оранжевый закат»: https://lumierann.ru/raboty/oranzhevyy-zakat/",
+    "source_url": null,
+    "image_url": "https://lumierann.ru/wp-content/uploads/2026/12/oranzhevyy-zakat.jpg",
+    "status": "publish"
+  },
+  "social": {
+    "telegram": {
+      "channel": "telegram",
+      "text": "В галерее — новая работа: «Оранжевый закат». Круглый холст 40 см, акрил: горячее небо, холодная вода и линия горизонта, где стихии находят равновесие.\n\nВторое название работы — «Равновесие стихий». Как она устроена и где смотреть — в «Культурном дневнике»: https://lumierann.ru/kulturnyj-dnevnik/oranzhevyy-zakat-novaya-rabota/\n\n#Lumiera #живопись #МаринаЕремина",
+      "image_url": "https://lumierann.ru/wp-content/uploads/2026/12/oranzhevyy-zakat.jpg"
+    },
+    "vk": {
+      "channel": "vk",
+      "text": "В галерее — новая работа «Оранжевый закат». Круглый холст диаметром 40 см, акрил: горячее небо, холодная вода и линия горизонта, где стихии находят равновесие.\n\nВторое название работы — «Равновесие стихий». Небо здесь почти без границы, а внизу тяжёлая вода держит отражения; композиция держится на горизонте.\n\nКак устроена работа и где её смотреть — в «Культурном дневнике»: https://lumierann.ru/kulturnyj-dnevnik/oranzhevyy-zakat-novaya-rabota/\n\n#Lumiera #живопись #МаринаЕремина",
+      "image_url": "https://lumierann.ru/wp-content/uploads/2026/12/oranzhevyy-zakat.jpg"
+    }
+  },
+  "publication": {
+    "mode": "published_partial",
+    "telegram": {
+      "status": "published",
+      "previewed": true,
+      "result": {
+        "message_id": 20,
+        "channel": "@LumieraNN",
+        "image_attached": true,
+        "note": "Отправлено прямым upload фото (Telegram не смог забрать картинку по URL)."
+      }
+    },
+    "vk": {
+      "status": "published",
+      "previewed": true,
+      "result": {
+        "post_id": 21,
+        "owner_id": -243962961,
+        "url": "https://vk.com/wall-243962961_21",
+        "image_attached": false,
+        "note": "Текст опубликован; фото не прикреплено — нужен user token со scope photos."
+      }
+    }
+  },
+  "questions": [],
+  "warnings": [
+    "Работа отнесена к серии «Море»; отдельная серия «Равновесие стихий» не создавалась.",
+    "Цена не указана — на сайте отображается «Цена по запросу».",
+    "Telegram: опубликовано сообщение 20 с фотографией.",
+    "ВКонтакте: текст опубликован (post 21), но без фотографии — загрузка фото требует user token со scope photos; текущий токен имеет только vkid.personal_info."
+  ]
+}
